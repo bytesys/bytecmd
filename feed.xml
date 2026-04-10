@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>ByteCMD</title>
+    <link href="https://bytecmd.com/feed.xml" rel="self" />
+    <link href="https://bytecmd.com" />
+    <updated>2026-04-10T14:24:39+02:00</updated>
+    <author>
+        <name>ByteCMD Editorial</name>
+    </author>
+    <id>https://bytecmd.com</id>
+
+    <entry>
+        <title>ByteCMD</title>
+        <author>
+            <name>ByteCMD Editorial</name>
+        </author>
+        <link href="https://bytecmd.com/bytecmd.html"/>
+        <id>https://bytecmd.com/bytecmd.html</id>
+
+        <updated>2026-04-10T14:24:39+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    ByteCMD covers AI tools, automation, developer workflows and digital systems. Practical guides on AI tools, automation workflows, developer utilities and the systems shaping modern technical work. ## What ByteCMD covers **AI Tools** Useful tools, models, interfaces and workflows that improve real technical work. **Automation** Command-line,&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>ByteCMD covers AI tools, automation, developer workflows and digital systems.</p>
+<p> </p>
+<div>Practical guides on AI tools, automation workflows, developer utilities and the systems shaping modern technical work.<br><br>## What ByteCMD covers<br><br>**AI Tools**  <br>Useful tools, models, interfaces and workflows that improve real technical work.<br><br>**Automation**  <br>Command-line, no-code and API-based automations that save time and reduce repetitive tasks.<br><br>**Developer Systems**  <br>Terminal workflows, infrastructure basics, utilities and digital operating habits.<br><br>**Built for practical readers**  <br>ByteCMD is for people who prefer useful signal over hype — fast reads, actionable setups and cleaner technical workflows.</div>
+            ]]>
+        </content>
+    </entry>
+</feed>
